@@ -1,3 +1,6 @@
-**Welcome to the Gearplus wiki.**
+# **Welcome to the Gearplus wiki.**
+
 ![](https://static.planetminecraft.com/files/resource_media/screenshot/12633871-capture.png)
-Here, we keep track of changes, upcoming features and everything there
+
+
+Here, we will guide you through the basics of the resource pack.
